@@ -1,0 +1,26 @@
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.vbproj.AssemblyReference.cache
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.Form1.resources
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.Resources.resources
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.vbproj.GenerateResource.cache
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.vbproj.CoreCompileInputs.cache
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Collezioni.exe.config
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Collezioni.exe
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Collezioni.pdb
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\bin\Debug\Collezioni.xml
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.exe
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.xml
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.pdb
+C:\Users\joe_n\source\repos\Collezioni\Collezioni\obj\Debug\Collezioni.Form2.resources
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\bin\Debug\Lego.exe.config
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\bin\Debug\Lego.exe
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\bin\Debug\Lego.pdb
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\bin\Debug\Lego.xml
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Collezioni.vbproj.AssemblyReference.cache
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Lego.Form1.resources
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Lego.Form2.resources
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Lego.Resources.resources
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Collezioni.vbproj.GenerateResource.cache
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Collezioni.vbproj.CoreCompileInputs.cache
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Lego.exe
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Lego.xml
+C:\Users\joe_n\source\repos\Collezioni - Copia\Collezioni\obj\Debug\Lego.pdb
